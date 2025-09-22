@@ -1,0 +1,20 @@
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import MinMaxScaler
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_squared_error, r2_score
+from sklearn.preprocessing import MinMaxScaler
+import os 
+import glob 
+# load dataset
+folder_path = r"C:\Users\AliAbdullah\OneDrive - Meridian Solutions\Desktop\stockprize\_MConverter.eu_a.us.csv"
+stock_price_dataset = pd.read_csv(folder_path,index_col=False)
+print(stock_price_dataset.head())
+stock_price_dataset['Date'] = pd.to_datetime(data['Date'])
+data = stock_price_dataset.sort_values('Date')
+data.reset_index(drop=True,inplace=True)
+close_data = data[['Close']]
+features = data[['Open','High','Low','Close','Volume']]
+scaler = 
